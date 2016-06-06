@@ -1,1 +1,1 @@
-Welcome to the Learn-Laravel-5 wiki!
+从 2016 版起，《Laravel 系列入门教程【最适合中国人的 Laravel 教程】》将迁移到更适合做教程发布平台的 Github Wiki 上来，历史版本管理、评论账号系统、回复通知、历史数据沉积检索方面都有很多好处。
